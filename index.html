@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08090b">
+  <title>Computronic Lelo | Servicio técnico para laptops y PC</title>
+  <meta name="description" content="Mantenimiento, optimización e instalación de sistemas y programas para darle una nueva vida a tu laptop o PC.">
+  <meta property="og:title" content="Computronic Lelo | Servicio técnico para laptops y PC">
+  <meta property="og:description" content="Revivimos y preparamos laptops y PC para estudio, trabajo o venta.">
+  <meta property="og:type" content="website">
+  <!-- Al publicar, reemplaza esta ruta por la URL absoluta de Netlify. -->
+  <meta property="og:image" content="assets/og-cover.svg">
+  <meta property="og:image:alt" content="Computronic Lelo, servicios técnicos y digitales">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Computronic Lelo, ir al inicio">
+        <span class="brand-mark" aria-hidden="true">CL</span>
+        <span>Computronic <strong>Lelo</strong></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+
+      <div class="nav-panel" id="nav-links">
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#beneficios">Beneficios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <a class="button button-small button-primary js-whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Contactar a Computronic Lelo por WhatsApp">
+          WhatsApp <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero section-dark" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-glow glow-one" aria-hidden="true"></div>
+      <div class="hero-glow glow-two" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span></span> Especialistas en revivir laptops y PC.</div>
+          <h1 id="hero-title">No botes tu laptop. <em>Le damos una nueva vida.</em></h1>
+          <p>Mantenimiento, optimización, instalación de sistemas operativos, programas esenciales y preparación de equipos para estudio, trabajo o venta.</p>
+          <div class="hero-actions">
+            <a class="button button-primary js-whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Solicitar diagnóstico por WhatsApp">
+              Solicitar diagnóstico <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button button-secondary" href="#servicios">Ver servicios <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="trust-line" aria-label="Características del servicio">
+            <span><i aria-hidden="true">✓</i> Diagnóstico inicial</span>
+            <span><i aria-hidden="true">✓</i> Atención por WhatsApp</span>
+            <span><i aria-hidden="true">✓</i> Delivery según disponibilidad</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-1" aria-label="Selector de necesidades del equipo">
+          <div class="device-card diagnostic-card">
+            <div class="device-top">
+              <span class="device-logo">CL</span>
+              <span class="status"><i></i> Disponible</span>
+            </div>
+            <div class="diagnostic-heading">
+              <div class="mini-label">DIAGNÓSTICO RÁPIDO</div>
+              <h2>¿Qué necesita tu equipo?</h2>
+            </div>
+            <div class="diagnostic-options" role="tablist" aria-label="Necesidad del equipo">
+              <button class="diagnostic-option active" type="button" role="tab" aria-selected="true" data-case="slow">Está lenta</button>
+              <button class="diagnostic-option" type="button" role="tab" aria-selected="false" data-case="system">Sistema operativo</button>
+              <button class="diagnostic-option" type="button" role="tab" aria-selected="false" data-case="sell">Quiero venderla</button>
+              <button class="diagnostic-option" type="button" role="tab" aria-selected="false" data-case="programs">Necesito programas</button>
+            </div>
+            <div class="diagnostic-result" aria-live="polite">
+              <h3 id="diagnostic-title">Mi laptop está lenta</h3>
+              <p id="diagnostic-text">Una laptop puede ponerse lenta por falta de mantenimiento, exceso de programas, disco duro antiguo, poca memoria RAM, temperatura elevada o un sistema mal optimizado. Revisamos el estado del equipo y te orientamos sobre la mejor solución antes de hacer cambios innecesarios.</p>
+              <a id="diagnostic-link" class="button button-primary" href="https://wa.me/51969252343?text=Hola%2C%20vengo%20de%20la%20web%20de%20Computronic%20Lelo.%20Mi%20laptop%20est%C3%A1%20lenta%20y%20quiero%20una%20orientaci%C3%B3n." target="_blank" rel="noopener noreferrer">Consultar por laptop lenta <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true"><span></span> Explora nuestros servicios</div>
+    </section>
+
+    <section class="section services" id="servicios" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-kicker">LO QUE HACEMOS</span>
+            <h2 id="services-title">Soluciones para laptops, PC<br><em>y entorno digital.</em></h2>
+          </div>
+          <p>Atención clara para rendimiento, mantenimiento, sistemas operativos, programas y preparación de equipos.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card service-featured reveal">
+            <div class="card-number">01</div>
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20M9 16v4m6-4v4"/></svg></div>
+            <h3>Laptops y PC</h3>
+            <p>Diagnóstico, mantenimiento y optimización para mejorar el rendimiento de tu equipo.</p>
+            <ul>
+              <li>Diagnóstico de laptops y PC</li>
+              <li>Limpieza interna y mantenimiento preventivo</li>
+              <li>Cambio de pasta térmica</li>
+              <li>Optimización de rendimiento</li>
+              <li>Cambio o instalación de SSD, HDD y memoria RAM</li>
+              <li>Revisión de temperatura, lentitud, encendido y errores comunes</li>
+            </ul>
+            <a class="text-link js-whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Consultar por soporte técnico en WhatsApp">Consultar servicio <span>↗</span></a>
+          </article>
+
+          <article class="service-card reveal delay-1">
+            <div class="card-number">02</div>
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="m14 3 7 7m0-7-9 9-2 4 4-2 9-9"/></svg></div>
+            <h3>Sistemas y programas</h3>
+            <p>Instalación y configuración de sistemas operativos y aplicaciones esenciales.</p>
+            <ul>
+              <li>Instalación de Windows</li>
+              <li>Instalación de macOS compatible</li>
+              <li>Instalación de Linux</li>
+              <li>Instalación de ChromeOS Flex</li>
+              <li>Instalación de drivers y utilitarios</li>
+              <li>Instalación de Office, PDF, navegadores y programas esenciales</li>
+            </ul>
+            <a class="text-link js-whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Consultar por edición digital en WhatsApp">Consultar servicio <span>↗</span></a>
+          </article>
+
+          <article class="service-card reveal delay-2">
+            <div class="card-number">03</div>
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 12h8m-4-4v8"/><circle cx="12" cy="12" r="9"/><path d="M7 20.5 5 22l.5-3M17 20.5 19 22l-.5-3"/></svg></div>
+            <h3>Preparación y soporte digital</h3>
+            <p>Preparamos tu equipo o archivos para estudio, trabajo, venta o presentación.</p>
+            <ul>
+              <li>Preparación de laptops para estudio, trabajo o venta</li>
+              <li>Evaluación básica para venta de laptop usada</li>
+              <li>Organización y conversión de archivos PDF</li>
+              <li>Digitalización y mejora visual de documentos</li>
+              <li>Edición básica de imágenes</li>
+              <li>Diseño simple de flyers, portadas y piezas digitales</li>
+            </ul>
+            <a class="text-link js-whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Solicitar asesoramiento por WhatsApp">Consultar servicio <span>↗</span></a>
+          </article>
+        </div>
+        <p class="services-note">También puedes consultar por revisión básica de impresoras, audio, cables, conectores y periféricos.</p>
+      </div>
+    </section>
+
+    <section class="section process" id="proceso" aria-labelledby="process-title">
+      <div class="container process-layout">
+        <div class="process-intro reveal">
+          <span class="section-kicker">CÓMO TRABAJAMOS</span>
+          <h2 id="process-title">Simple, directo y <em>sin complicaciones.</em></h2>
+          <p>Un proceso sencillo para revisar el problema, elegir la mejor alternativa y coordinar el servicio.</p>
+          <a class="button button-light js-whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Iniciar una consulta por WhatsApp">Empezar una consulta <span>↗</span></a>
+        </div>
+        <ol class="timeline reveal delay-1">
+          <li><span>01</span><div><h3>Me escribes</h3><p>Cuéntame qué sucede con tu equipo.</p></div></li>
+          <li><span>02</span><div><h3>Revisamos el caso</h3><p>Evaluamos la información y el estado del equipo.</p></div></li>
+          <li><span>03</span><div><h3>Te doy alternativas</h3><p>Conoces las opciones adecuadas antes de decidir.</p></div></li>
+          <li><span>04</span><div><h3>Coordinamos atención</h3><p>Acordamos la modalidad y el momento del servicio.</p></div></li>
+          <li><span>05</span><div><h3>Entrego con explicación</h3><p>Recibes el equipo y las recomendaciones necesarias.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section benefits" id="beneficios" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="center-heading reveal">
+          <span class="section-kicker">POR QUÉ ELEGIRNOS</span>
+          <h2 id="benefits-title">¿Por qué confiar tu laptop<br><em>a Computronic Lelo?</em></h2>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit-card reveal"><span>01</span><div class="benefit-symbol">◎</div><h3>Diagnóstico explicado</h3><p>Antes de hacer cambios, te explico qué puede estar fallando.</p></article>
+          <article class="benefit-card reveal delay-1"><span>02</span><div class="benefit-symbol">◇</div><h3>Soluciones según tu equipo</h3><p>Revisamos sistema, disco, RAM, temperatura y uso real antes de recomendar.</p></article>
+          <article class="benefit-card reveal delay-2"><span>03</span><div class="benefit-symbol">✓</div><h3>Atención directa</h3><p>Coordinas por WhatsApp y puedes enviar fotos o videos del problema.</p></article>
+          <article class="benefit-card reveal"><span>04</span><div class="benefit-symbol">↗</div><h3>Preparación completa</h3><p>Dejamos el equipo listo para estudiar, trabajar, vender o usar a diario.</p></article>
+          <article class="benefit-card reveal delay-1"><span>05</span><div class="benefit-symbol">⌂</div><h3>Opciones flexibles</h3><p>Atención coordinada, delivery o domicilio según disponibilidad.</p></article>
+          <article class="benefit-card reveal delay-2"><span>06</span><div class="benefit-symbol">✦</div><h3>Soporte posterior</h3><p>Si algo instalado por nosotros presenta fallas, revisamos el caso según garantía del servicio.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="contacto" aria-labelledby="cta-title">
+      <div class="cta-orb" aria-hidden="true"></div>
+      <div class="container cta-content reveal">
+        <span class="section-kicker">HABLEMOS</span>
+        <h2 id="cta-title">¿Tu laptop necesita <em>una nueva vida?</em></h2>
+        <p>Cuéntame qué problema tiene tu equipo y te oriento por WhatsApp. Revisamos rendimiento, sistema, programas, mantenimiento o preparación para venta.</p>
+        <a class="button button-white js-whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Consultar a Computronic Lelo por WhatsApp">Consultar por WhatsApp <span aria-hidden="true">↗</span></a>
+        <small>Respuesta sujeta a horario y disponibilidad.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#inicio"><span class="brand-mark">CL</span><span>Computronic <strong>Lelo</strong></span></a>
+        <p>Servicios técnicos y digitales para personas que buscan soluciones claras y confiables.</p>
+      </div>
+      <div class="footer-column"><h3>Navegación</h3><a href="#servicios">Servicios</a><a href="#proceso">Proceso</a><a href="#beneficios">Beneficios</a></div>
+      <div class="footer-column"><h3>Contacto</h3><a class="js-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp: <span class="js-whatsapp-number">969 252 343</span></a><span>Atención previa coordinación</span></div>
+    </div>
+    <div class="container footer-bottom"><p>© <span id="current-year"></span> Computronic Lelo. Todos los derechos reservados.</p><p>La atención está sujeta a disponibilidad y evaluación previa del servicio.</p></div>
+  </footer>
+
+  <a class="whatsapp-float js-whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Abrir conversación con Computronic Lelo en WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.5 4.1 1.6 5.9L.2 24l6.5-1.7a11.8 11.8 0 0 0 5.4 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.4Zm-8.4 18.2c-1.7 0-3.4-.5-4.9-1.3l-.4-.2-3.9 1 1-3.8-.2-.4A9.8 9.8 0 0 1 2.3 12a9.8 9.8 0 1 1 9.8 9.7Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-1.8-.9-3-1.6-4.2-3.7-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.9 0 1.7 1.2 3.3 1.4 3.5.2.2 2.4 3.7 5.9 5.2 2.2.9 3.1 1 4.2.8.7-.1 1.8-.8 2.1-1.5.3-.7.3-1.3.2-1.5-.2-.3-.5-.4-.8-.5Z"/></svg>
+    <span>¿Necesitas ayuda?</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
